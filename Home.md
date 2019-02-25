@@ -43,20 +43,20 @@
 1. Locally, check out or git pull our latest build script (I will add the desktop image and welcome note to this package)
 1. AirDrop repo folder to new machine
 1. Comment out or remove things from the install script according to user account type
-Developers
-Creatives
-Admins
-chmod +x install.sh (this installs most all our software via Homebrew)
-./install.sh
-Babysit the script while it runs to enter passwords at random intervals
-If installing VirtualBox, you will need to allow the oracle extension to run from the security settings
+   1. Developers
+   1. Creatives
+   1. Admins
+1. `chmod +x install.sh` (this installs most all our software via Homebrew)
+1. `./install.sh`
+1. Babysit the script while it runs to enter passwords at random intervals
+1. If installing VirtualBox, you will need to allow the Oracle extension to run from the security settings
 
 ## Finishing Touches
 1. Log in as the primary (non-Kanopi) user
 1. Skip all personalization settings and double-check privacy settings as you go through the first boot config for this user
 1. Add browser extensions for the following
-1. LastPass (use the universal installer for all browsers: Chrome, Firefox, Opera, Safari - you will have to actually OPEN the browsers once to do this)
-1. Zoom (I only add this to Chrome)
+   1. LastPass (use the universal installer for all browsers: Chrome, Firefox, Opera, Safari - you will have to actually OPEN the browsers once to do this)
+   1. Zoom (I only add this to Chrome)
 1. Move desktop image to Pictures folder
 1. Set desktop image
 1. Import welcome note to Notes app and edit appropriately
