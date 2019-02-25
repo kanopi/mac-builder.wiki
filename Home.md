@@ -1,3 +1,5 @@
+# MacOS Configuration Checklist
+
 ## Previously Owned Laptops
 1. Boot in recovery mode (cmd+R)
 1. Disk manager > Reformat
