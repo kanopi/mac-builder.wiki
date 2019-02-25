@@ -26,7 +26,7 @@
 1. Do not enable guest account
 
 ## Security Configuration
-1. Settings > Security > Encrypt Hard Drive (this can take a while; machine must be plugged in to run)
+1. Settings > Security > Turn on FileVault (this can take a while; machine must be plugged in to run)
 1. Select “Use Encryption Key”
 1. Record key in a secure LastPass note
 1. Enable Firewall
